@@ -56,24 +56,18 @@ I'm a Software Engineer who graduated in 2026 from the Faculty of Computers and 
 <br/><br/>
 Artificial Intelligence & Data<br/>
 <img src="https://skillicons.dev/icons?i=py,pytorch,opencv&theme=dark" alt="AI"/><br/>
-<img src="https://img.shields.io/badge/Generative_AI-064E3B?style=for-the-badge&logo=openai&logoColor=white" alt="GenAI"/>
-<img src="https://img.shields.io/badge/Agentic_AI-059669?style=for-the-badge&logo=anthropic&logoColor=white" alt="Agentic AI"/>
-<img src="https://img.shields.io/badge/Computer_Vision-10B981?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/NLP_/_NLTK-4B8BBE?style=for-the-badge" alt="NLP"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 <br/><br/>
 Backend & Databases<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,dotnet,cs,cpp,java,sqlite&theme=dark" alt="Backend"/><br/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core"/>
 <br/><br/>
 Tools, Deployment & DevOps<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools"/><br/>
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 <img src="https://img.shields.io/badge/Cursor-4D4D4D?style=for-the-badge" alt="Cursor"/>
 <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white" alt="Copilot"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+
 
 </div>
 <br/>
